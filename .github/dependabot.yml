@@ -6,7 +6,7 @@ updates:
       interval: "monthly"
       time: "08:00"
       timezone: "America/Sao_Paulo"
-    open-pull-requests-limit: 3
+    open-pull-requests-limit: 0
     groups:
       maven-minor-patch:
         applies-to: "version-updates"
